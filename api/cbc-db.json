@@ -1,0 +1,145 @@
+{
+  "clubs": [
+    {
+      "id": "club-01",
+      "name": "Seattle Feminist Comic Book Club",
+      "focus": "Feminist & Queer Voices in Comics",
+      "meeting_format": "In-Person",
+      "default_location": "Phoenix Comics, Seattle, WA",
+      "regular_schedule": {
+        "social_reading": "2nd Sunday of the month at 1:00 PM PST (Books & Brunch)",
+        "discussion": "Last Sunday of the month at 5:00 PM PST"
+      }
+    }
+  ],
+  "books": [
+    {
+      "id": "101",
+      "club_id": "club-01",
+      "title": "Storm",
+      "publisher": "Marvel Comics",
+      "reading_month": "April 2026",
+      "status": "completed"
+    },
+    {
+      "id": "102",
+      "club_id": "club-01",
+      "title": "Something is Killing the Children",
+      "publisher": "BOOM! Studios",
+      "reading_month": "May 2026",
+      "status": "completed"
+    },
+    {
+      "id": "103",
+      "club_id": "club-01",
+      "title": "Chromatic Fantasy",
+      "publisher": "Silver Sprocket",
+      "reading_month": "June 2026",
+      "status": "completed"
+    },
+    {
+      "id": "104",
+      "club_id": "club-01",
+      "title": "Nights",
+      "publisher": "Image Comics",
+      "reading_month": "July 2026",
+      "status": "completed"
+    },
+    {
+      "id": "105",
+      "club_id": "club-01",
+      "title": "Supergirl",
+      "publisher": "DC Comics",
+      "reading_month": "August 2026",
+      "status": "completed"
+    },
+    {
+      "id": "106",
+      "club_id": "club-01",
+      "title": "Sex Criminals",
+      "publisher": "Image Comics",
+      "reading_month": "September 2026",
+      "status": "completed"
+    },
+    {
+      "id": "107",
+      "club_id": "club-01",
+      "title": "Beneath the Trees Where Nobody Sees",
+      "publisher": "IDW Publishing",
+      "reading_month": "October 2026",
+      "status": "completed"
+    },
+    {
+      "id": "108",
+      "club_id": "club-01",
+      "title": "Trial of the Amazons",
+      "publisher": "DC Comics",
+      "reading_month": "November 2026",
+      "status": "current"
+    },
+    {
+      "id": "109",
+      "club_id": "club-01",
+      "title": "Cutting Garden",
+      "publisher": "Independent / Zine",
+      "reading_month": "December 2026",
+      "status": "planned"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "club_id": "club-01",
+      "title": "Books & Brunch: Trial of the Amazons",
+      "event_type": "social_reading",
+      "date": "November 8, 2026",
+      "time": "1:00 PM PST",
+      "location": "Phoenix Comics, Seattle, WA",
+      "description": "Casual hangout to eat snacks and read the monthly comic together.",
+      "book_id": "108"
+    },
+    {
+      "id": "2",
+      "club_id": "club-01",
+      "title": "Monthly Discussion: Trial of the Amazons",
+      "event_type": "discussion",
+      "date": "November 29, 2026",
+      "time": "5:00 PM PST",
+      "location": "Phoenix Comics, Seattle, WA",
+      "description": "Group discussion on the November comic selection.",
+      "book_id": "108"
+    },
+    {
+      "id": "3",
+      "club_id": "club-01",
+      "title": "Books & Brunch: Cutting Garden",
+      "event_type": "social_reading",
+      "date": "December 13, 2026",
+      "time": "1:00 PM PST",
+      "location": "Phoenix Comics, Seattle, WA",
+      "description": "Casual hangout to eat snacks and read the monthly comic together.",
+      "book_id": "109"
+    },
+    {
+      "id": "4",
+      "club_id": "club-01",
+      "title": "Monthly Discussion: Cutting Garden",
+      "event_type": "discussion",
+      "date": "December 27, 2026",
+      "time": "5:00 PM PST",
+      "location": "Phoenix Comics, Seattle, WA",
+      "description": "Group discussion on the December comic selection.",
+      "book_id": "109"
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "1",
+      "club_id": "club-01",
+      "title": "Monstress, Vol. 1",
+      "publisher": "Image Comics",
+      "target_month": "January 2027",
+      "notes": "Dark fantasy with strong matriarchal world-building."
+    }
+  ]
+}
