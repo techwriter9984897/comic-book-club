@@ -24,6 +24,8 @@ with a club and a comic book reading selection.
 | `description` | string | Description of the event and its activities. |
 | `book_id` | string | (Optional) Identifier of the associated book record. |
 
+The 'book_id' property corresponds to the id property in the Books resource. To identify the comic book associated with an event, retrieve the club's books and locate the book with the matching ID.
+
 ## Event types
 
 | Value | Description |

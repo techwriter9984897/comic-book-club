@@ -31,3 +31,4 @@ The Comic Book Club API provides access to clubs, books, events, and suggestions
 ## Tutorials
 
 - [Tutorial](docs/tutorial.html)
+- [Identify the Comic Book Associated with a Scheduled Event](docs/identify-event-book.html)
