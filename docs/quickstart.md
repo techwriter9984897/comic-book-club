@@ -1,4 +1,4 @@
----
+/---
 title: Quick Start
 layout: default
 nav_order: 2    
@@ -150,7 +150,7 @@ terminal running JSON Server and press `Ctrl+C`.
 
 You are now ready to explore the Comic Book Club API.
 
-- [Create Your Own Comic Book Club](tutorial.md)
+- [Create Your Own Comic Book Club](tutorial.html)
 - [GET](get.md)
 - [POST](post.md)
 - [PUT](put.md)
