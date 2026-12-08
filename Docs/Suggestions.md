@@ -1,3 +1,8 @@
+---
+title: Events
+layout: default
+nav_order: 6
+---
 
 # Suggestions Resource Reference
 

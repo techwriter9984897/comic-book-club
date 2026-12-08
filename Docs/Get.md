@@ -1,3 +1,8 @@
+---
+title: Get
+layout: default
+nav_order: 8
+---
 
 # GET
 
@@ -9,7 +14,7 @@ existing resources.
 
 | Endpoint | Description |
 | --- | --- |
-| `GET /clubs` | Retrieve all registered comic book clubs. |
+| `GET /clubs` | Retrieve all registered book clubs. |
 | `GET /clubs/{club_id}/books` | Retrieve a club's reading selections. |
 | `GET /clubs/{club_id}/events` | Retrieve a club's scheduled events. |
 | `GET /clubs/{club_id}/suggestions` | Retrieve a club's book suggestions. |

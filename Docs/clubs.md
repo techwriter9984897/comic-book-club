@@ -1,3 +1,8 @@
+---
+title: Clubs
+layout: default
+nav_order: 3
+---
 # Clubs Resource Reference
 
 The Clubs resource contains information about comic book

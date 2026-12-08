@@ -4,6 +4,9 @@ layout: default
 nav_order: 1
 ---
 
+The Comic Book Club API provides access to clubs,
+books, events, and suggestions.
+
 # Comic Book Club API
 
 ## Getting Started

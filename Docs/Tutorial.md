@@ -1,3 +1,8 @@
+---
+title: Tutorial
+layout: default
+nav_order: 11
+---
 
 # Create Your Own Comic Book Club
 

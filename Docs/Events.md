@@ -1,4 +1,8 @@
-
+---
+title: Events
+layout: default
+nav_order: 5
+---
 # Events Resource Reference
 
 The Events resource contains information about scheduled

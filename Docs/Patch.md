@@ -1,4 +1,9 @@
-
+---
+title: Clubs
+layout: default
+nav_order: 10 
+---
+       
 # PATCH
 
 Use the PATCH method to modify specific properties

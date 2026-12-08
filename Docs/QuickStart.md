@@ -1,4 +1,8 @@
-
+---
+title: Quick Start
+layout: default
+nav_order: 2    
+---
 # Quickstart
 
 Get started with the Comic Book Club API by setting
