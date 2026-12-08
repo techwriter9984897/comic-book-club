@@ -150,7 +150,7 @@ terminal running JSON Server and press `Ctrl+C`.
 
 You are now ready to explore the Comic Book Club API.
 
-- [Create Your Own Comic Book Club](tutorial.html)
+- [Create Your Own Comic Book Club](https://techwriter9984897.github.io/comic-book-club/docs/tutorial.html#:~:text=Delete-,Tutorial,-This%20site%20uses/.)
 - [GET](get.md)
 - [POST](post.md)
 - [PUT](put.md)
