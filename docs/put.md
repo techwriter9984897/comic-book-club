@@ -1,5 +1,5 @@
 ---
-title: Pu9
+title: Put
 layout: default
 nav_order: 9
 ---
