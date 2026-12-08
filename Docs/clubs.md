@@ -11,9 +11,9 @@ locations, and recurring meeting schedules.
 | `id` | string | Unique identifier for the club. |
 | `name` | string | Name of the club. |
 | `focus` | string | Primary theme or area of interest. |
-| `meeting_format` | string | Format in which club meetings are conducted. |
-| `default_location` | string | Primary meeting location. |
-| `regular_schedule` | object | Recurring meeting schedule. |
+| `meeting_format` | string | Format in which club meetings are conducted. Optons are In-person, Online, or Hybrid. |
+| `default_location` | string | Standard venue or virtual platform for events. |
+| `regular_schedule` | object | Summary of the club's recurring cadence. |
 
 ### Regular schedule object
 

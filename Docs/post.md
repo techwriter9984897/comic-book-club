@@ -10,8 +10,8 @@ is not provided.
 
 | Endpoint | Description |
 | --- | --- |
-| `POST /clubs` | Register a new comic book club. |
-| `POST /books` | Add a comic book to a club's reading list. |
+| `POST /clubs` | Register a new book club. |
+| `POST /books` | Add a book to a club's reading list. |
 | `POST /events` | Schedule a new club event. |
 | `POST /suggestions` | Submit an anonymous book suggestion. |
 

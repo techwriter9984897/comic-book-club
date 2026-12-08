@@ -18,7 +18,7 @@ with a club and a comic book reading selection.
 | `time` | string | Scheduled time and time zone of the event. |
 | `location` | string | Location of the event. |
 | `description` | string | Description of the event and its activities. |
-| `book_id` | string | Identifier of the associated book record. |
+| `book_id` | string | (Optional) Identifier of the associated book record. |
 
 ## Event types
 
