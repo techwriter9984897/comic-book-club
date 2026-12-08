@@ -1,7 +1,7 @@
 ---
 title: Create Your Own Club
 layout: default
-nav_order: 11
+nav_order: 12
 ---
 
 # Create Your Own Comic Book Club

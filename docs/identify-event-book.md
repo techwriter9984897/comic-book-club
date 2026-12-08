@@ -1,7 +1,7 @@
 ---
 title: Identify an Event's Comic Book
 layout: default
-nav_order: 12
+nav_order: 14
 ---
 
 # Identify the Comic Book Associated with a Scheduled Event
