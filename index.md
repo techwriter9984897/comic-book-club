@@ -32,3 +32,5 @@ The Comic Book Club API provides access to clubs, books, events, and suggestions
 
 - [Create Your Own Comic Book Club](docs/create-your-own-club.html)
 - [Identify the Comic Book Associated with a Scheduled Event](docs/identify-event-book.html)
+- [Update a Club's Reading List](docs/update-reading-list.html)
+- [Submit an Anonymous Book Suggestion](docs/submit-book-suggestion.html)
