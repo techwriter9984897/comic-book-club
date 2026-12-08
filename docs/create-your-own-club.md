@@ -1,5 +1,5 @@
 ---
-title: Tutorial
+title: Create Your Own Club
 layout: default
 nav_order: 11
 ---
