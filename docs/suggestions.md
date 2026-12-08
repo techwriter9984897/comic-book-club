@@ -1,5 +1,5 @@
 ---
-title: Events
+title: Suggestions
 layout: default
 nav_order: 6
 ---
