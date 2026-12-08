@@ -1,0 +1,9 @@
+title: Comic Book Club API
+description: Developer documentation for the Comic Book Club API
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
