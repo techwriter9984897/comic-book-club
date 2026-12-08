@@ -1,5 +1,5 @@
  ---
-title: Delet  
+title: Delete
 layout: default
 nav_order: 11
 ---
