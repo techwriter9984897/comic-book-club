@@ -1,29 +1,34 @@
+
 ---
 title: Home
 layout: default
 nav_order: 1
 ---
 
-The Comic Book Club API provides access to clubs,
-books, events, and suggestions.
-
 # Comic Book Club API
+
+The Comic Book Club API provides access to clubs, books, events, and suggestions.
 
 ## Getting Started
 
-- [Quick Start](quickstart.html)
+- [Overview](docs/overview.html)
+- [Quick Start](docs/quickStart.html)
 
 ## Resources
 
-- [Clubs](clubs.html)
-- [Books](books.html)
-- [Events](events.html)
-- [Suggestions](suggestions.html)
+- [Clubs](docs/clubs.html)
+- [Books](docs/books.html)
+- [Events](docs/events.html)
+- [Suggestions](docs/suggestions.html)
 
 ## REST Operations
 
-- [POST](post.html)
-- [GET](get.html)
-- [PUT](put.html)
-- [PATCH](patch.html)
-- [DELETE](delete.html)
+- [POST](docs/post.html)
+- [GET](docs/get.html)
+- [PUT](docs/put.html)
+- [PATCH](docs/patch.html)
+- [DELETE](docs/delete.html)
+
+## Tutorials
+
+- [Tutorial](docs/tutorial.html)
