@@ -12,7 +12,7 @@ The Comic Book Club API provides access to clubs, books, events, and suggestions
 ## Getting Started
 
 - [Overview](docs/overview.html)
-- [Quick Start](docs/quickStart.html)
+- [Quick Start](docs/quickstart.html)
 
 ## Resources
 
