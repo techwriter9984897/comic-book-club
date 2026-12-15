@@ -1,7 +1,8 @@
 ---
 title: Update a Club's Reading List
 layout: default
-nav_order: 13
+parent: Tutorials
+nav_order: 2
 ---
 
 # Update a Club's Reading List

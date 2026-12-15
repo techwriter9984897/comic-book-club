@@ -1,7 +1,8 @@
 ---
 title: Submit an Anonymous Book Suggestion
 layout: default
-nav_order: 14
+parent: Tutorials
+nav_order: 4
 ---
 
 # Submit an Anonymous Book Suggestion

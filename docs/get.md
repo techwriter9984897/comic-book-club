@@ -1,7 +1,8 @@
 ---
 title: GET
 layout: default
-nav_order: 8
+parent: REST Operations
+nav_order: 1
 ---
 
 # GET

@@ -1,7 +1,8 @@
 ---
 title: Events
 layout: default
-nav_order: 5
+parent: Resource Reference
+nav_order: 3
 ---
 # Events Resource Reference
 

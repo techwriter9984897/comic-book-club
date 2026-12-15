@@ -1,7 +1,8 @@
 ---
 title: Delete
 layout: default
-nav_order: 11
+parent: REST Operations
+nav_order: 5
 ---
 
 # DELETE

@@ -1,7 +1,8 @@
 ---
 title: Identify an Event's Book
 layout: default
-nav_order: 14
+parent: Tutorials
+nav_order: 3
 ---
 
 # Identify the Book Associated with a Scheduled Event

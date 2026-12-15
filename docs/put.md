@@ -1,7 +1,8 @@
 ---
 title: Put
 layout: default
-nav_order: 9
+parent: REST Operations
+nav_order: 3
 ---
 
 # PUT

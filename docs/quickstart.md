@@ -1,6 +1,7 @@
 ---
 title: Quick Start
 layout: default
+parent: Getting Started
 nav_order: 2    
 ---
 # Quickstart

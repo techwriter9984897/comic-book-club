@@ -1,7 +1,8 @@
 ---
 title: Patch
 layout: default
-nav_order: 10 
+parent: REST Operations
+nav_order: 4
 ---
        
 # PATCH

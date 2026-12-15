@@ -1,7 +1,8 @@
 ---
 title: Clubs
 layout: default
-nav_order: 3
+parent: Resource Reference
+nav_order: 1
 ---
 # Clubs Resource Reference
 
