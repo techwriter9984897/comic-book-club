@@ -6,9 +6,22 @@ nav_order: 14
 
 # Submit an Anonymous Book Suggestion
 
-Use the Comic Book Club API to recommend book for a club's future reading list.
+Use the Comic Book Club API to recommend a book for a club's future reading list.
 
 The Suggestions resource allows users to submit recommendations without providing personal information, such as names or email addresses.
+
+## Privacy considerations
+
+The Suggestions resource does not require submitter
+identity or contact information. This does not
+guarantee anonymity at the network or server level.
+
+## Resource relationships
+
+Suggestions are stored separately from the club's
+reading list. Submitting a suggestion does not
+automatically add the comic book to the Books
+resource.
 
 ## Prerequisites
 
@@ -31,6 +44,10 @@ The following properties are supported:
 | `target_month` | string | No | Suggested reading month in Month YYYY format. |
 | `notes` | string | No | Additional information about the recommendation. |
 
+**Note:** Required properties describe the intended
+API contract. The local mock server may not enforce
+all property validation rules.
+
 ## Step 2: Submit the suggestion
 
 Send a POST request to the Suggestions resource.
@@ -38,11 +55,14 @@ Send a POST request to the Suggestions resource.
 ### Request
 
 ```http
-POST /suggestions
+POST http://localhost:3000/suggestions
 Content-Type: application/json
 ```
 
 ### Request body
+
+Do not include names, email addresses, or other
+personal information in the `notes` property.
 
 ```json
 {
@@ -55,6 +75,9 @@ Content-Type: application/json
 ```
 
 ### cURL example
+
+Alternatively, use the following cURL command to
+submit the POST request from a terminal.
 
 ```bash
 curl -X POST http://localhost:3000/suggestions \
@@ -68,13 +91,28 @@ curl -X POST http://localhost:3000/suggestions \
   }'
 ```
 
+### Minimal request body
+
+Alternatively, submit a suggestion using only the
+required properties:
+
+```json
+{
+  "club_id": "club-01",
+  "title": "Paper Girls, Vol. 1"
+}
+```
+
 ### Response
 
 Status code: `201 Created`
 
+The following response corresponds to the full
+request body example.
+
 ```json
 {
-  "id": "2",
+  "id": "{suggestion_id}",
   "club_id": "club-01",
   "title": "Paper Girls, Vol. 1",
   "publisher": "Image Comics",
@@ -83,7 +121,12 @@ Status code: `201 Created`
 }
 ```
 
-The API automatically generates a unique suggestion ID. The returned ID may differ from the example.
+The server automatically generates a unique string
+identifier for the suggestion.
+
+The placeholder `{suggestion_id}` represents the
+identifier returned by the server. Copy the value
+of the `id` property for use in Step 3.
 
 ## Step 3: Verify the suggestion
 
@@ -92,28 +135,32 @@ Send a GET request to retrieve the club's book suggestions.
 ### Request
 
 ```http
-GET /clubs/club-01/suggestions
+GET http://localhost:3000/suggestions?club_id=club-01
 ```
 
 ### cURL example
 
 ```bash
-curl http://localhost:3000/clubs/club-01/suggestions
+curl "http://localhost:3000/suggestions?club_id=club-01"
 ```
 
 ### Response
 
 Status code: `200 OK`
 
-Locate the newly submitted suggestion in the response. Verify that its ID and properties match the POST response.
+The server returns a JSON array containing the
+club's book suggestions.
 
-## Privacy considerations
+Confirm the following:
 
-- Personal information is not required to submit a suggestion.
-- Do not include names, email addresses, or other personal information in the `notes` property.
-- Suggestions are stored separately from the club's reading list.
+- The array contains the newly submitted suggestion.
+- The `id` property matches the identifier returned
+  in Step 2.
+- The `club_id` property is set to `club-01`.
+- The remaining properties match the POST response.
 
-Submitting a suggestion does not automatically add the comic book to the Books resource.
+If no suggestions match the specified club
+identifier, the server returns an empty array (`[]`).
 
 ## Troubleshooting
 
@@ -124,9 +171,11 @@ Submitting a suggestion does not automatically add the comic book to the Books r
 | Suggestion not listed | Verify the club ID and retrieve the club's suggestions again. |
 | Connection failure | Verify that the API server is running. |
 
-## Related topics
 
-- [Suggestions Resource](suggestions.html)
-- [Clubs Resource](clubs.html)
-- [POST Operation](post.html)
-- [GET Operation](get.html)
+## Related resources
+
+- [Quick Start](quickstart.md)
+- [Suggestions](suggestions.md)
+- [Clubs](clubs.md)
+- [POST](post.md)
+- [GET](get.md)

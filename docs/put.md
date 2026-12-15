@@ -45,6 +45,10 @@ removed from the existing resource.
 Preserve the associated `club_id` when replacing
 a book, event, or suggestion record.
 
+**Note:** Property definitions and supported values describe
+the intended API contract. The local mock server may not
+enforce all property validation rules.
+
 ## Example
 
 The following example replaces an existing book
@@ -86,11 +90,28 @@ Expected status code: `200 OK`
 }
 ```
 
+### Verify the replacement
+
+Send a GET request to retrieve the updated book record.
+
+```http
+GET http://localhost:3000/books/109
+```
+
+Confirm the following:
+
+- The response returns `200 OK`.
+- The `reading_month` property is set to `January 2027`.
+- The `id` and `club_id` properties retain their original values.
+- All other properties match the representation provided
+  in the PUT request.
+
 ## Status codes
 
 | Status code | Description |
 | --- | --- |
 | `200 OK` | The resource was successfully replaced. |
+| `404 Not Found` | The specified resource does not exist. |
 
 ## PUT versus PATCH
 
@@ -99,10 +120,12 @@ Expected status code: `200 OK`
 | PUT | Replace an existing resource. | Complete resource representation. |
 | PATCH | Partially update an existing resource. | Properties to be modified. |
 
+
 ## Related resources
 
 - [Clubs](clubs.md)
 - [Books](books.md)
 - [Events](events.md)
 - [Suggestions](suggestions.md)
+- [GET](get.md)
 - [PATCH](patch.md)

@@ -24,20 +24,24 @@ Send a GET request to retrieve the books associated with the club.
 ### Request
 
 ```http
-GET /clubs/club-01/books
+GET http://localhost:3000/books?club_id=club-01
 ```
 
 ### cURL example
 
 ```bash
-curl http://localhost:3000/clubs/club-01/books
+curl "http://localhost:3000/books?club_id=club-01"
 ```
 
 ### Response
 
 Status code: `200 OK`
 
-Locate the book you want to update. The following example shows one record from the response.
+The server returns a JSON array containing the
+books associated with the specified club.
+
+Locate the book you want to update. The following
+example shows one record from the response.
 
 ```json
 {
@@ -71,7 +75,7 @@ Send a PATCH request to change the reading status to `completed`.
 ### Request
 
 ```http
-PATCH /books/108
+PATCH http://localhost:3000/books/108
 Content-Type: application/json
 ```
 
@@ -84,6 +88,9 @@ Content-Type: application/json
 ```
 
 ### cURL example
+
+Alternatively, use the following cURL command to
+submit the PATCH request from a terminal.
 
 ```bash
 curl -X PATCH http://localhost:3000/books/108 \
@@ -112,30 +119,36 @@ The PATCH operation updates only the specified property. All other book properti
 
 Send a GET request to retrieve the updated book record.
 
+
 ### Request
 
 ```http
-GET /books/108
+GET http://localhost:3000/books/108
 ```
 
-### cURL example
+### Verify the response
 
-```bash
-curl http://localhost:3000/books/108
-```
+Confirm the following:
 
-Verify that the `status` property is set to `completed`.
+- The response returns `200 OK`.
+- The `id` property is set to `108`.
+- The `status` property is set to `completed`.
+- All other properties match the original book
+  record retrieved in Step 1.
 
 ## Troubleshooting
 
 | Issue | Resolution |
 | --- | --- |
-| Book not found | Verify the book ID and associated club ID. |
-| Incorrect reading status | Verify the status value against the supported reading statuses. |
+| Empty reading list | Verify the `club_id` query parameter and its value. |
+| `404 Not Found` | Verify the book ID. |
+| Incorrect reading status | Verify the status value against the supported reading statuses. The local mock server may not enforce supported values. |
 | Update not reflected | Verify the PATCH response and retrieve the book record again. |
+| Connection failure | Verify that the API server is running. |
 
-## Related topics
+## Related resources
 
-- [Books Resource](books.html)
-- [GET Operation](get.html)
-- [PATCH Operation](patch.html)
+- [Quick Start](quickstart.md)
+- [Books](books.md)
+- [GET](get.md)
+- [PATCH](patch.md)

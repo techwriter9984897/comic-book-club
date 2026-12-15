@@ -6,7 +6,15 @@ nav_order: 1
 
 # Comic Book Club API
 
-The Comic Book Club API provides access to clubs, books, events, and suggestions.
+
+The Comic Book Club API enables users to manage
+comic book clubs, track reading selections, schedule
+events, and submit book suggestions.
+
+This documentation describes the resources, REST
+operations, and workflows supported by the simulated
+API.
+
 
 ## Getting Started
 

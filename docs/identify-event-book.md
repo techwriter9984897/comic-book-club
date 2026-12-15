@@ -1,12 +1,12 @@
 ---
-title: Identify an Event's Comic Book
+title: Identify an Event's Book
 layout: default
 nav_order: 14
 ---
 
-# Identify the Comic Book Associated with a Scheduled Event
+# Identify the Book Associated with a Scheduled Event
 
-Use the Comic Book Club API to identify the comic book featured at a scheduled club event. This tutorial demonstrates how to retrieve event information and use the associated book ID to retrieve book details.
+Use the Comic Book Club API to identify the book featured at a scheduled club event. This tutorial demonstrates how to retrieve event information and use the associated book ID to retrieve book details.
 
 ## Prerequisites
 
@@ -22,20 +22,22 @@ Send a GET request to retrieve the club's events.
 ### Request
 
 ```http
-GET /clubs/club-01/events
+GET /events?club_id=club-01
 ```
 
 ### cURL example
 
 ```bash
-curl http://localhost:3000/clubs/club-01/events
+curl "http://localhost:3000/events?club_id=club-01"
 ```
 
 ### Response
 
 Status code: `200 OK`
 
-Locate the desired event in the response. The following example shows the event scheduled for December 13, 2026.
+The response contains a JSON array of event records associated with the specified club.
+
+Locate the desired event in the response. The following example shows an individual event record for December 13, 2026.
 
 ```json
 {
@@ -59,6 +61,8 @@ The `book_id` property corresponds to the `id` property in the Books resource.
 
 In this example, the book ID is `109`.
 
+If the event does not specify a book ID, there is no associated book to retrieve.
+
 ## Step 3: Retrieve the book details
 
 Use the book ID to retrieve the associated book record.
@@ -72,12 +76,14 @@ GET /books/109
 ### cURL example
 
 ```bash
-curl http://localhost:3000/books/109
+curl "http://localhost:3000/books/109"
 ```
 
 ### Response
 
 Status code: `200 OK`
+
+The response contains a single JSON object representing the requested book.
 
 ```json
 {
@@ -92,7 +98,10 @@ Status code: `200 OK`
 
 ## Step 4: Verify the results
 
-Verify that the `id` property in the book record matches the `book_id` property in the event record.
+Confirm the following:
+
+- The `id` property in the book record matches the `book_id` property in the event record.
+- The `club_id` property matches in both records.
 
 The comic book associated with the December 13, 2026 event is **Cutting Garden**.
 
@@ -100,9 +109,11 @@ The comic book associated with the December 13, 2026 event is **Cutting Garden**
 
 | Issue | Resolution |
 | --- | --- |
-| Event not found | Verify the club ID and event date. |
+| Empty event array (`[]`) | Verify the club ID and confirm that the club has scheduled events. |
+| Desired event not found | Verify the event date and title. |
 | Missing book ID | The event does not specify an associated comic book. |
-| 404 Not Found | Verify that the book ID corresponds to an existing book record. |
+| `404 Not Found` when retrieving the book | Verify that the book ID corresponds to an existing book record. |
+| Mismatched club IDs | Verify that the event references a book associated with the same club. |
 
 ## Related topics
 

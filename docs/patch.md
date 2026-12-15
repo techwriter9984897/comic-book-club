@@ -41,6 +41,10 @@ to be modified.
 Refer to the applicable resource reference for
 property definitions and supported values.
 
+**Note:** Property definitions and supported values describe
+the intended API contract. The local mock server may not
+enforce all property validation rules.
+
 ## Example
 
 The following example updates the time and location
@@ -84,6 +88,21 @@ including the modified and unchanged properties.
 }
 ```
 
+### Verify the update
+
+Send a GET request to retrieve the updated event.
+
+```http
+GET http://localhost:3000/events/2
+```
+
+Confirm the following:
+
+- The response returns `200 OK`.
+- The `time` property is set to `6:00 PM PST`.
+- The `location` property reflects the updated location.
+- Properties not included in the PATCH request remain unchanged.
+
 ## Additional example
 
 The following example updates the reading status
@@ -96,7 +115,7 @@ PATCH http://localhost:3000/books/108
 Content-Type: application/json
 ```
 
-### Additional request body
+### Request body
 
 ```json
 {
@@ -104,14 +123,38 @@ Content-Type: application/json
 }
 ```
 
+### Response
+
+Status code: `200 OK`
+
+The response contains the complete updated book record.
+
+
+### Verify the update
+
+Send a GET request to retrieve the updated book record.
+
+```http
+GET http://localhost:3000/books/108
+```
+
+Confirm the following:
+
+- The response returns `200 OK`.
+- The `status` property is set to `completed`.
+- Properties not included in the PATCH request remain unchanged.
+
 ## Status codes
 
 | Status code | Description |
 | --- | --- |
 | `200 OK` | The resource was successfully updated. |
+| `404 Not Found` | The specified resource does not exist. |
 
 ## Related resources
 
 - [Books](books.md)
 - [Events](events.md)
+- [GET](get.md)
 - [PUT](put.md)
+- [Update a Club's Reading List](update-reading-list.md)

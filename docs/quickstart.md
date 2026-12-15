@@ -14,7 +14,6 @@ from the database.
 Before you begin, ensure that you have:
 
 - Node.js and npm installed.
-- A local copy of the `cbc-db.json` database file.
 - A terminal or command-line interface.
 - A web browser or an API client, such as Postman.
 
@@ -33,13 +32,16 @@ If installed, each command returns a version number.
 If either command is not recognized, download and
 install Node.js from [nodejs.org](https://nodejs.org/).
 
+
 ## Step 2: Download the database
 
-Download or clone the Comic Book Club API GitHub
-repository to your local computer.
+Download or clone the [Comic Book Club API GitHub repository](https://github.com/techwriter9984897/comic-book-club)
+to your local computer.
 
-Locate the `cbc-db.json` file. This file contains
-four resource collections:
+Locate the `cbc-db.json` file in the `api` directory
+(`api/cbc-db.json`).
+
+This file contains four resource collections:
 
 - `clubs`
 - `books`
@@ -49,19 +51,24 @@ four resource collections:
 Create a backup copy of the database file before
 performing operations that modify its contents.
 
+
 ## Step 3: Start the API server
 
-Open a terminal and navigate to the directory
+Open a terminal and navigate to the `api` directory
 containing `cbc-db.json`.
 
 Run the following command:
 
 ```bash
-npx json-server cbc-db.json
+npx json-server@1.0.0-beta.15 cbc-db.json
 ```
 
 If prompted to install JSON Server, confirm the
 installation.
+
+The examples in this documentation were reviewed
+against JSON Server version `1.0.0-beta.15` running
+on Node.js version `24.24.0`.
 
 The API server is accessible at the following
 base URL when running on port 3000:
@@ -150,7 +157,7 @@ terminal running JSON Server and press `Ctrl+C`.
 
 You are now ready to explore the Comic Book Club API.
 
-- [Create Your Own Comic Book Club](docs/create-your-own-club.html)
+- [Create Your Own Comic Book Club](create-your-own-club.md)
 - [GET](get.md)
 - [POST](post.md)
 - [PUT](put.md)
