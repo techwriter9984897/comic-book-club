@@ -4,7 +4,7 @@ layout: default
 nav_order: 0
 ---
 
-![Comic Book Club API — connecting clubs, reading selections, events, and book suggestions](assets/images/comic_book_cover.png)
+![Comic Book Club API — connecting clubs, reading selections, events, and book suggestions](assets/images/Comic_Book_Cover.png)
 
 # Comic Book Club API
 
