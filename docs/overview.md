@@ -30,6 +30,9 @@ requiring personal member information.
 | [Events](events.md) | Manage individual scheduled club activities and associated reading selections. |
 | [Suggestions](suggestions.md) | Submit and retrieve proposed reading selections. |
 
+## Resource Relationships
+![API resource relationships](../assets/images/resource-relationships.svg)
+
 ## Getting started
 
 The documentation examples use a local mock API

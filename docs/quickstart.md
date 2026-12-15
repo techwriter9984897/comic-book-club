@@ -85,6 +85,13 @@ Keep the terminal open while using the API.
 Retrieve a list of registered comic book clubs
 using the GET method.
 
+The following diagram illustrates how an API client
+communicates with the local mock server.
+
+![HTTP request and response between an API client and JSON Server](../assets/images/request-response.svg)
+
+*Figure 1. API request and response sequence.*
+
 ### Request
 
 ```http
