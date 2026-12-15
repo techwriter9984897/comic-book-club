@@ -41,30 +41,3 @@ API.
     <a href="docs/tutorials.html">View tutorials →</a>
   </div>
 </div>
-
-## Getting Started
-
-- [Overview](docs/overview.html)
-- [Quick Start](docs/quickstart.html)
-
-## Resources
-
-- [Clubs](docs/clubs.html)
-- [Books](docs/books.html)
-- [Events](docs/events.html)
-- [Suggestions](docs/suggestions.html)
-
-## REST Operations
-
-- [POST](docs/post.html)
-- [GET](docs/get.html)
-- [PUT](docs/put.html)
-- [PATCH](docs/patch.html)
-- [DELETE](docs/delete.html)
-
-## Tutorials
-
-- [Create Your Own Comic Book Club](docs/create-your-own-club.html)
-- [Identify the Comic Book Associated with a Scheduled Event](docs/identify-event-book.html)
-- [Update a Club's Reading List](docs/update-reading-list.html)
-- [Submit an Anonymous Book Suggestion](docs/submit-book-suggestion.html)
