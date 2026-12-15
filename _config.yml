@@ -7,3 +7,5 @@ plugins:
   - jekyll-remote-theme
 
 search_enabled: true
+
+color_scheme: comic-book
