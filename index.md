@@ -8,7 +8,6 @@ nav_order: 0
 
 # Comic Book Club API
 
-
 The Comic Book Club API enables users to manage
 comic book clubs, track reading selections, schedule
 events, and submit book suggestions.

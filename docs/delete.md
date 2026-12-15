@@ -63,7 +63,6 @@ database.
 | `204 No Content` | The resource was successfully deleted without a response body. |
 | `404 Not Found` | The specified resource was not found. |
 
-
 ## Verify deletion
 
 Send a GET request for the deleted resource.
@@ -122,7 +121,6 @@ associated resources.
 
 Deleting a club may leave associated records in
 the database that reference a nonexistent club.
-
 
 ### Identify associated records
 
