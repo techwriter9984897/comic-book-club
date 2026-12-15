@@ -3,12 +3,12 @@
 
 ## Project overview
 
-This project demonstrates the development of developer-facing 
-documentation for a simulated REST API that supports independent 
-comic book clubs, reading selections, scheduled events, and 
+This project demonstrates the development of developer-facing
+documentation for a simulated REST API that supports independent
+comic book clubs, reading selections, scheduled events, and
 book suggestions.
 
-The project was completed as part of an API documentation course 
+The project was completed as part of an API documentation course
 and expanded into a professional technical writing portfolio piece.
 
 ## Explore the documentation
@@ -30,7 +30,7 @@ As the technical writer, I was responsible for:
 ## Documentation deliverables
 
 | Deliverable | Description |
-|---|---|
+| --- | --- |
 | Getting Started | API overview, Quick Start, security and privacy considerations |
 | Resource Reference | Clubs, Books, Events, and Suggestions |
 | REST Operations | GET, POST, PUT, PATCH, and DELETE |
@@ -48,7 +48,7 @@ The documentation is organized around three developer needs:
 
 ## Technical validation
 
-Representative REST requests were executed against a local mock 
+Representative REST requests were executed against a local mock
 API using Postman and JSON Server.
 
 Validation activities included:
@@ -75,8 +75,8 @@ Validation activities included:
 
 ## Project scope
 
-This project focuses on API documentation, information architecture, 
-developer experience, and technical publishing. The API is a 
+This project focuses on API documentation, information architecture,
+developer experience, and technical publishing. The API is a
 simulated service rather than a production implementation.
 
 ## Author
