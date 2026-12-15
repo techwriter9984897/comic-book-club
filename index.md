@@ -17,6 +17,35 @@ This documentation describes the resources, REST
 operations, and workflows supported by the simulated
 API.
 
+<h2>Explore the documentation</h2>
+
+<div class="home-grid">
+
+  <a class="home-card" href="docs/getting-started.html">
+    <h3>Getting Started</h3>
+    <p>Set up the API and make your first request.</p>
+    <span>Get started →</span>
+  </a>
+
+  <a class="home-card" href="docs/resource-reference.html">
+    <h3>Resource Reference</h3>
+    <p>Explore resources, properties, and relationships.</p>
+    <span>Explore resources →</span>
+  </a>
+
+  <a class="home-card" href="docs/rest-operations.html">
+    <h3>REST Operations</h3>
+    <p>Retrieve, create, update, and delete records.</p>
+    <span>Explore operations →</span>
+  </a>
+
+  <a class="home-card" href="docs/tutorials.html">
+    <h3>Tutorials</h3>
+    <p>Follow practical, step-by-step workflows.</p>
+    <span>View tutorials →</span>
+  </a>
+
+</div>
 
 ## Getting Started
 
