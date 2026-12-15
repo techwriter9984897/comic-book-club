@@ -1,5 +1,5 @@
 ---
-title: Put
+title: PUT
 layout: default
 parent: REST Operations
 nav_order: 3

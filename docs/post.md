@@ -1,5 +1,5 @@
 ---
-title: Post
+title: POST
 layout: default
 parent: REST Operations
 nav_order: 2

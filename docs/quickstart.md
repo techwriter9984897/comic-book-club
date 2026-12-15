@@ -4,7 +4,7 @@ layout: default
 parent: Getting Started
 nav_order: 2    
 ---
-# Quickstart
+# Quick Start
 
 Get started with the Comic Book Club API by setting
 up a local API server and retrieving information

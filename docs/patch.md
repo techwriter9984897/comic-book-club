@@ -1,5 +1,5 @@
 ---
-title: Patch
+title: PATCH
 layout: default
 parent: REST Operations
 nav_order: 4
