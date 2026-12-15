@@ -20,26 +20,26 @@ API.
 <h2>Explore the documentation</h2>
 
 <div class="home-grid" markdown="0">
-  <a class="home-card" href="docs/getting-started.html">
+  <div class="home-card">
     <h3>Getting Started</h3>
     <p>Set up the API and make your first request.</p>
-    <span>Get started →</span>
-  </a>
-  <a class="home-card" href="docs/resource-reference.html">
+    <a href="docs/getting-started.html">Get started →</a>
+  </div>
+  <div class="home-card">
     <h3>Resource Reference</h3>
     <p>Explore resources, properties, and relationships.</p>
-    <span>Explore resources →</span>
-  </a>
-  <a class="home-card" href="docs/rest-operations.html">
+    <a href="docs/resource-reference.html">Explore resources →</a>
+  </div>
+  <div class="home-card">
     <h3>REST Operations</h3>
     <p>Retrieve, create, update, and delete records.</p>
-    <span>Explore operations →</span>
-  </a>
-  <a class="home-card" href="docs/tutorials.html">
+    <a href="docs/rest-operations.html">Explore operations →</a>
+  </div>
+  <div class="home-card">
     <h3>Tutorials</h3>
     <p>Follow practical, step-by-step workflows.</p>
-    <span>View tutorials →</span>
-  </a>
+    <a href="docs/tutorials.html">View tutorials →</a>
+  </div>
 </div>
 
 ## Getting Started
