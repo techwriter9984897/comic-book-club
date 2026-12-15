@@ -9,6 +9,16 @@ nav_order: 3
 
 Use the Comic Book Club API to identify the book featured at a scheduled club event. This tutorial demonstrates how to retrieve event information and use the associated book ID to retrieve book details.
 
+## Workflow Overview
+
+The following diagram illustrates how to identify
+and retrieve the book associated with a scheduled
+event.
+
+![Event-to-book lookup using the book_id property](../assets/images/event-book-lookup.svg)
+
+*Figure 1. Event-to-book lookup sequence.*
+
 ## Prerequisites
 
 - The API is running at `http://localhost:3000`.

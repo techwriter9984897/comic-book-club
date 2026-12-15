@@ -91,7 +91,6 @@ Confirm the following:
 If the club has no remaining suggestions, the
 server returns an empty array (`[]`).
 
-
 ## Resource dependencies
 
 Before deleting a resource, identify any associated
@@ -101,6 +100,19 @@ records.
   suggestions linked through `club_id`.
 - Books may have associated events linked through
   `book_id`.
+
+  ### Recommended Deletion Sequence
+
+When deleting a club and all its associated records,
+remove dependent records before deleting the club.
+
+![Recommended sequence for deleting a club and its dependent records](../assets/images/dependency-cleanup.svg)
+
+*Figure 1. Resource dependency cleanup sequence.*
+
+This sequence requires manual deletion of dependent
+records. Do not assume that the mock server performs
+automatic cascade deletion.
 
 ### Mock server behavior
 

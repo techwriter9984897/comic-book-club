@@ -11,6 +11,16 @@ This tutorial demonstrates how to register a new
 book club, add a reading selection, and schedule a
 discussion event using the Comic Book Club API.
 
+## Workflow Overview
+
+The following diagram illustrates the sequence of
+requests and how returned resource IDs are used
+in subsequent requests.
+
+![Club creation workflow showing three POST requests and resource ID dependencies](../assets/images/club-creation-workflow.svg)
+
+*Figure 1. Comic book club creation workflow.*
+
 ## Prerequisites
 
 Before beginning this tutorial, ensure that:
